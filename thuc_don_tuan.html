@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thực đơn tuần</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card-bg: #ffffff;
+    --accent: #2f9e6e;
+    --text: #2b2b2b;
+    --muted: #7a7a7a;
+    --tag-bg: #eaf6ef;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 16px;
+    background: var(--bg);
+    font-family: Verdana, Geneva, sans-serif;
+    color: var(--text);
+  }
+  .container { max-width: 480px; margin: 0 auto; }
+  .header { text-align: center; margin-bottom: 20px; }
+  .header h1 { font-size: 20px; margin: 0 0 4px; color: var(--accent); }
+  .header p { margin: 0; font-size: 12px; color: var(--muted); }
+  .day-card {
+    background: var(--card-bg);
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+  .day-title {
+    font-size: 15px;
+    font-weight: bold;
+    color: var(--accent);
+    margin-bottom: 8px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 6px;
+  }
+  .meal { padding: 8px 0; }
+  .meal + .meal { border-top: 1px dashed #eee; }
+  .meal-time { font-size: 11px; text-transform: uppercase; color: var(--muted); letter-spacing: 0.5px; }
+  .meal-main { font-size: 15px; font-weight: bold; margin: 2px 0 4px; }
+  .tag {
+    font-size: 10px;
+    font-weight: normal;
+    background: var(--tag-bg);
+    color: var(--accent);
+    padding: 2px 6px;
+    border-radius: 8px;
+    margin-left: 4px;
+  }
+  .meal-side { font-size: 13px; color: var(--muted); }
+  .footer { text-align: center; font-size: 11px; color: var(--muted); margin-top: 12px; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Thực đơn tuần</h1>
+      <p>Tạo ngày 30/06/2026</p>
+    </div>
+    <div class="day-card"><div class="day-title">Thứ 2</div><div class="meal"><div class="meal-time">Trưa</div><div class="meal-main">Bò xào cần tây <span class="tag">Xào / Kho</span></div><div class="meal-side">Rau ăn kèm: Giá đỗ xào hẹ</div></div><div class="meal"><div class="meal-time">Tối</div><div class="meal-main">Sườn non hấp tiêu đen <span class="tag">Hấp</span></div><div class="meal-side">Rau ăn kèm: Bí xanh xào tỏi</div></div></div><div class="day-card"><div class="day-title">Thứ 3</div><div class="meal"><div class="meal-time">Trưa</div><div class="meal-main">Cá basa áp chảo sốt chanh dây giảm đường <span class="tag">Nướng / Áp chảo</span></div><div class="meal-side">Rau ăn kèm: Su su xào tỏi</div></div><div class="meal"><div class="meal-time">Tối</div><div class="meal-main">Gà nướng muối ớt <span class="tag">Nướng / Áp chảo</span></div><div class="meal-side">Rau ăn kèm: Măng tây xào tỏi</div></div></div><div class="day-card"><div class="day-title">Thứ 4</div><div class="meal"><div class="meal-time">Trưa</div><div class="meal-main">Nộm tai heo rau thơm <span class="tag">Gỏi</span></div><div class="meal-side">Thêm món thịt: Tôm thịt nướng sả cuốn</div></div><div class="meal"><div class="meal-time">Tối</div><div class="meal-main">Bò nướng lá cách <span class="tag">Nướng / Áp chảo</span></div><div class="meal-side">Rau ăn kèm: Đậu cove xào tỏi</div></div></div><div class="day-card"><div class="day-title">Thứ 5</div><div class="meal"><div class="meal-time">Trưa</div><div class="meal-main">Gỏi rau cải xoong thịt bò <span class="tag">Gỏi</span></div><div class="meal-side">Thêm món thịt: Tôm hấp bia</div></div><div class="meal"><div class="meal-time">Tối</div><div class="meal-main">Gỏi cần tây thịt bò <span class="tag">Gỏi</span></div><div class="meal-side">Thêm món thịt: Thịt ba chỉ hấp cuốn bánh tráng rau sống</div></div></div><div class="day-card"><div class="day-title">Thứ 6</div><div class="meal"><div class="meal-time">Trưa</div><div class="meal-main">Gỏi củ hủ dừa tôm thịt <span class="tag">Gỏi</span></div><div class="meal-side">Thêm món thịt: Sườn hấp tương giảm đường</div></div><div class="meal"><div class="meal-time">Tối</div><div class="meal-main">Thịt bò xào ớt chuông <span class="tag">Xào / Kho</span></div><div class="meal-side">Rau ăn kèm: Rau sống diếp cá và rau thơm ăn kèm</div></div></div><div class="day-card"><div class="day-title">Thứ 7</div><div class="meal"><div class="meal-time">Trưa</div><div class="meal-main">Sườn xào chua ngọt giảm đường <span class="tag">Xào / Kho</span></div><div class="meal-side">Rau ăn kèm: Salad rau trộn dầu giấm</div></div><div class="meal"><div class="meal-time">Tối</div><div class="meal-main">Tôm xào bông cải <span class="tag">Xào / Kho</span></div><div class="meal-side">Rau ăn kèm: Dưa leo trộn giấm</div></div></div><div class="day-card"><div class="day-title">Chủ nhật</div><div class="meal"><div class="meal-time">Trưa</div><div class="meal-main">Vịt nướng chao <span class="tag">Nướng / Áp chảo</span></div><div class="meal-side">Rau ăn kèm: Cải thìa xào nấm</div></div><div class="meal"><div class="meal-time">Tối</div><div class="meal-main">Gỏi bò xoài xanh <span class="tag">Gỏi</span></div><div class="meal-side">Thêm món thịt: Thịt heo xào kim chi</div></div></div>
+    <div class="footer">Mỗi bữa một món thịt khác nhau trong tuần. Gỏi ghép thêm món thịt, món khác ghép thêm rau.</div>
+  </div>
+</body>
+</html>

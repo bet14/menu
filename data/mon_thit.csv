@@ -1,0 +1,121 @@
+id,ten_mon,nhom,ghi_chu,active
+1,Gỏi gà xé phay bắp chuối,goi,,1
+2,Gỏi gà xé phay hành tây,goi,,1
+3,Gỏi bò bóp thấu,goi,,1
+4,Gỏi bò rau càng cua,goi,,1
+5,Gỏi bò xoài xanh,goi,,1
+6,Gỏi tôm thịt rau muống bào,goi,,1
+7,Gỏi tôm thịt bưởi,goi,,1
+8,Gỏi ngó sen tôm thịt,goi,,1
+9,Gỏi ngó sen tai heo,goi,,1
+10,Nộm tai heo rau thơm,goi,,1
+11,Nộm sứa thịt ba chỉ,goi,,1
+12,Gỏi vịt bắp cải,goi,,1
+13,Gỏi vịt rau răm,goi,,1
+14,Gỏi thịt heo cuốn rau sống chấm mắm nêm,goi,,1
+15,Gỏi bò dưa leo,goi,,1
+16,Gỏi gà hoa chuối,goi,,1
+17,Gỏi mực thịt ba chỉ,goi,,1
+18,Gỏi cá hồi áp chảo,goi,,1
+19,Gỏi đu đủ thịt bò khô,goi,,1
+20,Gỏi rau cải xoong thịt bò,goi,,1
+21,Gỏi củ hủ dừa tôm thịt,goi,,1
+22,Gỏi cần tây thịt bò,goi,,1
+23,Gỏi rau diếp cá thịt heo,goi,,1
+24,Gỏi cà rốt củ cải thịt bò khô,goi,,1
+25,Gỏi rau muống thịt bò,goi,,1
+26,Gỏi xoài tôm khô thịt ba chỉ,goi,,1
+27,Gỏi atiso thịt gà,goi,,1
+28,Gỏi rau sam thịt heo,goi,,1
+29,Gỏi bò tái chanh,goi,,1
+30,Gỏi gà lá chanh non,goi,,1
+31,Sườn heo nướng sả ớt,nuong,,1
+32,Sườn heo nướng ngũ vị,nuong,,1
+33,Bò lá lốt nướng,nuong,,1
+34,Bò cuốn nấm kim châm nướng,nuong,,1
+35,Bò cuốn hành lá nướng,nuong,,1
+36,Gà nướng lá chanh,nuong,,1
+37,Gà nướng muối ớt,nuong,,1
+38,Gà nướng mật ong giảm đường,nuong,,1
+39,Đùi gà nướng sả,nuong,,1
+40,Cánh gà nướng tiêu,nuong,,1
+41,Thịt heo áp chảo sốt tiêu đen,nuong,,1
+42,Thịt ba chỉ nướng giấy bạc,nuong,,1
+43,Thịt ba chỉ nướng riềng mẻ,nuong,,1
+44,Vịt nướng chao,nuong,,1
+45,Vịt nướng lá mắc mật,nuong,,1
+46,Bò bít tết áp chảo,nuong,,1
+47,Heo áp chảo sốt nấm,nuong,,1
+48,Sườn cốt lết nướng sả,nuong,,1
+49,Chả cá thác lác nướng lá lốt,nuong,,1
+50,Tôm nướng muối ớt,nuong,,1
+51,Mực nướng sa tế,nuong,,1
+52,Cá basa áp chảo sốt chanh dây giảm đường,nuong,,1
+53,Ức gà áp chảo sốt chanh leo,nuong,,1
+54,Thịt nạc dăm nướng mật mía giảm đường,nuong,,1
+55,Sườn baby nướng BBQ giảm đường,nuong,,1
+56,Bò nướng lá cách,nuong,,1
+57,Gà nướng than hoa (phần nhỏ),nuong,,1
+58,Tôm thịt nướng sả cuốn,nuong,,1
+59,Nầm bò nướng,nuong,,1
+60,Lưỡi heo áp chảo sốt tiêu,nuong,,1
+61,Bò xào bông cải xanh,xao_kho,,1
+62,Bò xào nấm,xao_kho,,1
+63,Bò xào cải thìa,xao_kho,,1
+64,Bò xào măng tây,xao_kho,,1
+65,Gà xào sả ớt,xao_kho,,1
+66,Gà xào nấm,xao_kho,,1
+67,Gà xào hành tây,xao_kho,,1
+68,Thịt heo xào sả ớt,xao_kho,,1
+69,Thịt heo xào cải thìa,xao_kho,,1
+70,Thịt heo xào đậu cove,xao_kho,,1
+71,Mực xào sả ớt,xao_kho,,1
+72,Tôm xào bông cải,xao_kho,,1
+73,Thịt kho tàu giảm đường (kèm trứng cút),xao_kho,,1
+74,Thịt kho gừng,xao_kho,,1
+75,Cá kho tộ giảm đường,xao_kho,,1
+76,Sườn xào chua ngọt giảm đường,xao_kho,,1
+77,Thịt bò xào ớt chuông,xao_kho,,1
+78,Lòng gà xào sả ớt,xao_kho,,1
+79,Gan heo xào hành tây,xao_kho,,1
+80,Tôm thịt xào su su,xao_kho,,1
+81,Thịt heo xào kim chi,xao_kho,,1
+82,Bò xào cần tây,xao_kho,,1
+83,Gà xào gừng,xao_kho,,1
+84,Thịt heo xào nấm đông cô,xao_kho,,1
+85,Mực xào dưa leo,xao_kho,,1
+86,Tôm xào nấm tuyết,xao_kho,,1
+87,Heo xào sa tế,xao_kho,,1
+88,Bò xào tỏi tây,xao_kho,,1
+89,Cá lóc kho giảm đường,xao_kho,,1
+90,Thịt vịt xào măng (xào khô),xao_kho,,1
+91,Há cảo tôm thịt hấp,hap,,1
+92,Sủi cảo thịt hấp,hap,,1
+93,Tôm hấp sả,hap,,1
+94,Tôm hấp bia,hap,,1
+95,Thịt ba chỉ hấp cuốn bánh tráng rau sống,hap,,1
+96,Gà hấp lá chanh,hap,,1
+97,Gà hấp muối,hap,,1
+98,Cá hấp gừng hành,hap,,1
+99,Cá hấp xì dầu giảm đường,hap,,1
+100,Mực hấp gừng,hap,,1
+101,Sò hấp sả,hap,,1
+102,Nghêu hấp sả ớt,hap,,1
+103,Thịt heo hấp tỏi,hap,,1
+104,Chả cá thác lác hấp,hap,,1
+105,Trứng hấp thịt bằm,hap,,1
+106,Gà hấp hành gừng,hap,,1
+107,Tôm thịt hấp trứng,hap,,1
+108,Bò hấp sả,hap,,1
+109,Vịt hấp gừng,hap,,1
+110,Cá basa hấp tàu xì giảm đường,hap,,1
+111,Sườn non hấp tiêu đen,hap,,1
+112,Thịt cuốn nấm hấp,hap,,1
+113,Tôm cuốn thịt hấp,hap,,1
+114,Chả tôm hấp lá chuối,hap,,1
+115,Cá hồi hấp xì dầu giảm đường,hap,,1
+116,Đậu hũ nhồi thịt hấp,hap,,1
+117,Sườn hấp tương giảm đường,hap,,1
+118,Gà hấp nấm đông cô,hap,,1
+119,Tôm hấp nước dừa ít béo,hap,,1
+120,Thịt bò cuốn cải hấp,hap,,1
